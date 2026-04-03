@@ -1,0 +1,18 @@
+{
+  "[project]/components/map-view.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/map-view.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules__pnpm_0mqer7f._.js",
+      "static/chunks/components_map-view_tsx_03tzlj1._.js",
+      "static/chunks/0rgl_leaflet_dist_leaflet_0r1~0~7.css",
+      "static/chunks/components_map-view_tsx_0xhcxyj._.js"
+    ]
+  },
+  "[project]/components/particles-bg.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/particles-bg.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/components_particles-bg_tsx_01pgzq0._.js",
+      "static/chunks/components_particles-bg_tsx_0xhcxyj._.js"
+    ]
+  }
+}
